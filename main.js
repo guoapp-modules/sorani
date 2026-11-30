@@ -16,6 +16,7 @@ const categories = [
   { id: "1", name: "TV番剧" },
   { id: "2", name: "剧场动画" },
   { id: "5", name: "特摄剧场" },
+  { id: "7", name: "国漫" },
 ];
 
 function loginError(message) {
